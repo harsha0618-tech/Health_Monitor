@@ -1,0 +1,10 @@
+.gradle/
+**/build/
+local.properties
+gradle-*/
+.idea/
+.kotlin/
+.vscode/
+*.iml
+
+.gradle-home/
